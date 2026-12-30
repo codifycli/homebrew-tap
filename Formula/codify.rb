@@ -2,30 +2,30 @@
 class Codify < Formula
   desc "Install packages, apps, settings and whole setups with one command"
   homepage "https://codifycli.com"
-  version "2.1.1"
+  version "2.2.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://releases.codifycli.com/versions/2.1.1/10aab8d/codify-v2.1.1-10aab8d-darwin-arm64.tar.xz"
-      sha256 "5cec96eac9c4043b31f0d3c806674ca7066ecd6b706fff9f58c4e974f1d1cd67"
+      url "https://releases.codifycli.com/versions/2.2.0/a174905/codify-v2.2.0-a174905-darwin-arm64.tar.xz"
+      sha256 "f9135b994dc989a86384bcd2f18a784781806f572a540482e50a4e5d0b61240a"
     end
 
     on_intel do
-      url "https://releases.codifycli.com/versions/2.1.1/10aab8d/codify-v2.1.1-10aab8d-darwin-x64.tar.xz"
-      sha256 "ec1b2d322de95de3385218f06d5322dd6600b3e7175166c5ebae815a9b6bc9e3"
+      url "https://releases.codifycli.com/versions/2.2.0/a174905/codify-v2.2.0-a174905-darwin-x64.tar.xz"
+      sha256 "323703d06d508ec469a88ecda82e25c1236936e6f7865bee4820da987d0d50ad"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://releases.codifycli.com/versions/2.1.1/10aab8d/codify-v2.1.1-10aab8d-linux-arm64.tar.gz"
-      sha256 "d1f123ca03faba5649627493cb8731ed5678e23ce23a8c33ae705aeb49423510"
+      url "https://releases.codifycli.com/versions/2.2.0/a174905/codify-v2.2.0-a174905-linux-arm64.tar.gz"
+      sha256 "733ac8fe32fdda8db7303885821bc98965ec0f85da034bdffce8a22d256c75ff"
     end
 
     on_intel do
-      url "https://releases.codifycli.com/versions/2.1.1/10aab8d/codify-v2.1.1-10aab8d-linux-x64.tar.gz"
-      sha256 "5b62e16b9e7ea0c3d4f372745f3ca2279c189c95b880c4c74d5b184d17960023"
+      url "https://releases.codifycli.com/versions/2.2.0/a174905/codify-v2.2.0-a174905-linux-x64.tar.gz"
+      sha256 "a49db761e5133c0c9e7ee06d1a2d0a19d6e148f6276f3230ed9cc8be3d1c126d"
     end
   end
 
